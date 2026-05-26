@@ -273,6 +273,6 @@ if st.button("🚀 Predict Car Evaluation"):
 # =========================
 st.markdown("---")
 st.markdown(
-    "<center>Made with ❤️ using Streamlit</center>",
+    "<center>Developed By Manas</center>",
     unsafe_allow_html=True
 )
